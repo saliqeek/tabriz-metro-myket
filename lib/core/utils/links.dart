@@ -1,0 +1,50 @@
+import 'package:url_launcher/url_launcher.dart';
+
+import '../bazaar/bazaar_bridge.dart';
+import '../config/app_config.dart';
+
+/// Opens [url] in an external app/browser; returns false on failure.
+Future<bool> openExternal(String url) async {
+  try {
+    return await launchUrl(
+      Uri.parse(url),
+      mode: LaunchMode.externalApplication,
+    );
+  } on Object {
+    return false;
+  }
+}
+
+/// Opens the app page in the store so the user can rate it.
+/// Falls back to the store web page when the store app is not installed.
+Future<bool> openStoreRating() async {
+  if (AppConfig.myketStoreBuild) {
+    if (await openExternal(AppConfig.myketUrl)) return true;
+    return openExternal(AppConfig.myketWebUrl);
+  }
+  if (await BazaarBridge.openRating()) return true;
+  final app = await openExternal(AppConfig.bazaarUrl);
+  if (app) return true;
+  return openExternal(AppConfig.bazaarWebUrl);
+}
+
+/// Opens the store's review page for the app, ready for a comment.
+/// Falls back to the app page when the review intent is not handled.
+Future<bool> openStoreReview() async {
+  if (AppConfig.myketStoreBuild) {
+    if (await openExternal(AppConfig.myketReviewUrl)) return true;
+    return openStoreRating();
+  }
+  if (await BazaarBridge.openReview()) return true;
+  return openStoreRating();
+}
+
+/// Walking directions to a point in the user's map app.
+Future<bool> openWalkingDirections(double lat, double lng, {String? label}) {
+  final url = Uri.https('www.google.com', '/maps/dir/', {
+    'api': '1',
+    'destination': '$lat,$lng',
+    'travelmode': 'walking',
+  });
+  return openExternal(url.toString());
+}

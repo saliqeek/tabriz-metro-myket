@@ -1,0 +1,411 @@
+{
+  "@@locale": "en",
+  "appTitle": "Tabriz Metro",
+  "lineRoute": "Line 1 · Eyl Goli ⟷ Noor",
+  "navHome": "Home",
+  "navMap": "Line map",
+  "navTimetable": "Timetable",
+  "navStations": "Stations",
+  "yourStation": "Your station",
+  "changeStation": "Change",
+  "chooseStation": "Choose a station",
+  "weekday": "Weekday",
+  "holiday": "Friday & holiday",
+  "scheduleAuto": "Automatic",
+  "todayIs": "Today",
+  "headwayEvery": "Every {minutes} min",
+  "nextTrains": "Next trains",
+  "towardStation": "Toward {name}",
+  "minutesUnit": "min",
+  "now": "Now",
+  "arriving": "Arriving",
+  "departsAt": "Departs {time}",
+  "thenAt": "Then",
+  "live": "Live",
+  "noMoreTrainsToday": "No more trains today",
+  "firstTrainNextDay": "First train: {time}",
+  "endOfLineHere": "End of line in this direction",
+  "favoriteStations": "Favorite stations",
+  "noFavorites": "No favorites yet. Tap the star next to a station.",
+  "planTrip": "Plan a trip",
+  "estimated": "estimated",
+  "estimatedNote": "Times are estimates based on the official timetable.",
+  "schematic": "Schematic",
+  "city": "City",
+  "youAreHere": "You are here",
+  "hub": "Interchange",
+  "terminal": "Terminal",
+  "mapNoCoordinates": "Some stations have no coordinates and are hidden on the map.",
+  "mapAttribution": "© OpenStreetMap contributors",
+  "nearestStation": "Nearest station",
+  "distanceMeters": "{meters} m",
+  "distanceKm": "{km} km",
+  "walkMinutes": "{minutes} min walk",
+  "catchTrainIfLeaveNow": "Leave now and you'll catch the {time} train",
+  "walkingDirections": "Walking directions",
+  "locationUnavailable": "Your location is unavailable",
+  "enableLocation": "Enable location",
+  "myLocation": "My location",
+  "firstTrain": "First train",
+  "lastTrain": "Last train",
+  "headway": "Headway",
+  "hourLabel": "{hour}:00",
+  "direction": "Direction",
+  "favorite": "Favorite",
+  "unfavorite": "Remove favorite",
+  "searchStations": "Search stations",
+  "filterAll": "All",
+  "filterFavorites": "Favorites",
+  "filterNearby": "Near me",
+  "noResults": "No stations found",
+  "locationTitle": "Location access",
+  "locationBody": "Tabriz Metro uses your location to find the nearest station, estimate walking time and alert you before your stop.",
+  "locationPoint1": "Find the nearest station",
+  "locationPoint2": "Walking time to the station",
+  "locationPoint3": "Alert when nearing your stop",
+  "locationPrivacy": "Your location is processed on this device only and is never sent to any server.",
+  "locationAllow": "Allow access",
+  "notNow": "Not now",
+  "openSettings": "Open settings",
+  "locationDeniedForever": "Location access was denied. Enable it in system settings.",
+  "locationServiceOff": "Location services are turned off.",
+  "tripPlanner": "Trip planner",
+  "from": "From",
+  "to": "To",
+  "currentLocation": "My current location",
+  "swap": "Swap",
+  "walkToStation": "Walk to {station}",
+  "waitForTrain": "Wait at the platform",
+  "rideTrain": "Board the train",
+  "arriveAt": "Arrive at {station}",
+  "stopsCount": "{count} stops",
+  "startTrip": "Start trip",
+  "tripStarted": "Destination alert set",
+  "activeTrip": "Active trip",
+  "remainingToDestination": "to destination",
+  "arrivedAtDestination": "You have arrived",
+  "cancelTrip": "Cancel trip",
+  "serviceClosedToday": "Metro is closed today",
+  "nextClosure": "Next full closure: {name} — {date}",
+  "@nextClosure": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "serviceClosedReason": "{name}",
+  "@serviceClosedReason": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nextClosureOn": "Next closure: {date}",
+  "@nextClosureOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "departure": "Departure",
+  "arrival": "Arrival",
+  "total": "Total",
+  "minutesValue": "{minutes} min",
+  "noTripFound": "No trip found. Check origin and destination.",
+  "sameStation": "Origin and destination are the same",
+  "automations": "Automations",
+  "automationsIntro": "All reminders are scheduled on your device, without any server.",
+  "autoLeaveNow": "“Leave now” reminder",
+  "autoLeaveNowDesc": "When to leave to catch your train",
+  "autoDestination": "Destination alert",
+  "autoDestinationDesc": "Notifies you one stop before your destination",
+  "autoNearest": "Auto-select nearest station",
+  "autoNearestDesc": "On launch, when location is available",
+  "autoDayType": "Auto weekday/holiday detection",
+  "autoDayTypeDesc": "Fridays and official holidays use the holiday timetable",
+  "autoLastTrain": "Last-train reminder",
+  "autoLastTrainDesc": "30 minutes before the last train at your station",
+  "autoCommute": "Daily commute shortcut",
+  "autoCommuteDesc": "On workdays, at a set time",
+  "station": "Station",
+  "homeStation": "Home station",
+  "workStation": "Work station",
+  "reminderTime": "Time",
+  "walkToStationMinutes": "Time to reach the station",
+  "geofence": "Location-based alert while the app is open",
+  "holidaysNeedReview": "The bundled 1404–1405 official holiday list needs review.",
+  "notificationsDenied": "Notification permission was not granted.",
+  "settings": "Settings",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "textSize": "Text size",
+  "digits": "Digits",
+  "digitsFa": "Persian",
+  "digitsEn": "Latin",
+  "language": "Language",
+  "travel": "Travel",
+  "defaultStation": "Default station",
+  "none": "None",
+  "walkingSpeed": "Walking speed",
+  "speedSlow": "Slow",
+  "speedNormal": "Normal",
+  "speedFast": "Fast",
+  "schedule": "Schedule",
+  "notifications": "Notifications",
+  "updates": "Updates",
+  "autoCheckUpdates": "Check daily",
+  "updateChannel": "Release channel",
+  "channelStable": "Stable",
+  "channelBeta": "Beta",
+  "currentVersion": "Current version",
+  "checkNow": "Check now",
+  "data": "Data",
+  "dataVersion": "Timetable data version",
+  "clearFavorites": "Clear favorites",
+  "clearFavoritesConfirm": "Remove all favorite stations?",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "done": "Done",
+  "about": "About",
+  "updateTitle": "App update",
+  "updateAvailable": "Version {version} is available",
+  "upToDate": "You're on the latest version",
+  "checking": "Checking…",
+  "downloadAndInstall": "Download & install",
+  "downloading": "Downloading… {percent}%",
+  "verifying": "Verifying file…",
+  "install": "Install",
+  "skipVersion": "Skip this version",
+  "wifiOnly": "Download on Wi-Fi only",
+  "releaseNotes": "Release notes",
+  "size": "Size",
+  "date": "Date",
+  "openReleasePage": "Open release page",
+  "offline": "You're offline.",
+  "rateLimited": "GitHub rate limit reached; try again later.",
+  "checksumMismatch": "Downloaded file is invalid (SHA-256 mismatch).",
+  "noChecksum": "No checksum found for this release; refusing to install.",
+  "needWifi": "Connect to Wi-Fi or turn off “Wi-Fi only”.",
+  "noApk": "No APK for this device was found.",
+  "genericError": "Something went wrong: {message}",
+  "retry": "Retry",
+  "updateBanner": "New version {version} is ready",
+  "view": "View",
+  "openSource": "Open source · MIT",
+  "developer": "Developer",
+  "developerName": "Salar Havizari",
+  "email": "Email",
+  "website": "Website",
+  "project": "Project",
+  "sourceCode": "Source code",
+  "reportIssue": "Report an issue",
+  "starProject": "Star on GitHub",
+  "shareApp": "Share the app",
+  "shareText": "Tabriz Metro — free, open-source Line 1 timetable: {url}",
+  "shareTextStore": "Tabriz Metro — free Line 1 timetable, on Cafe Bazaar: {url}",
+  "dataSource": "Data source",
+  "dataSourceBody": "Official timetable posters of Tabriz Urban Railway Organization (Mehr 1404). Station coordinates from OpenStreetMap.",
+  "licenses": "Open-source licenses",
+  "versionLabel": "Version {version}",
+  "notifChannelName": "Trip reminders",
+  "notifChannelDesc": "Train reminders and destination alerts",
+  "notifLeaveNowTitle": "Time to leave",
+  "notifLeaveNowBody": "Leave now to catch the {time} train at {station}.",
+  "notifDestTitle": "Next stop: {station}",
+  "notifDestBody": "Get ready to get off; estimated arrival {time}.",
+  "notifLastTrainTitle": "Last train soon",
+  "notifLastTrainBody": "Last train from {station}: {times}",
+  "notifCommuteTitle": "Commute: {from} → {to}",
+  "notifCommuteBody": "Next train {time}, estimated arrival {arrival}",
+  "notificationsWebUnsupported": "Notifications are not supported on the web version; use the Android app for reminders.",
+  "fitLine": "Show whole line",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "inMinutes": "in {minutes} min",
+  "trainsRunning": "{count} trains running",
+  "swapDirection": "Switch direction",
+  "serviceEnded": "Service ended for today",
+  "nextTrainLabel": "Next train",
+  "lineOne": "Line 1",
+  "simPositionsNote": "Simulated positions based on the timetable",
+  "simBadge": "Simulated",
+  "simPlay": "Play simulation",
+  "simPause": "Pause simulation",
+  "simSpeed": "Simulation speed",
+  "simTime": "Simulation time",
+  "simResetNow": "Back to now",
+  "simStepBack": "One minute earlier",
+  "simStepForward": "One minute later",
+  "simChooseDate": "Choose service date",
+  "simActiveTrains": "{count} active runs",
+  "simFollow": "Follow this train",
+  "simFollowing": "Following train",
+  "simUnfollow": "Stop following",
+  "simDirectionAll": "Both",
+  "simDirectionNoor": "Toward Noor",
+  "simDirectionEylGoli": "Toward Eyl Goli",
+  "simTrains": "Simulated trains",
+  "simNoTrains": "No scheduled train is running at this time.",
+  "simCompleted": "Completed",
+  "trainInfoTitle": "Simulated train",
+  "trainInfoId": "Run ID",
+  "trainInfoFrom": "From",
+  "trainInfoTo": "To",
+  "trainInfoOrigin": "Departed origin {time}",
+  "trainInfoEtaNext": "Next station in {seconds} s",
+  "trainInfoEtaDestination": "Destination arrival {time}",
+  "trainInfoRemaining": "{count} stops remaining",
+  "trainInfoProgress": "Segment progress {percent}%",
+  "trainInfoSource": "Position source",
+  "trainInfoSourceSimulated": "Scheduled simulation (timetable)",
+  "trainInfoFreshness": "Computed for {time} from the bundled timetable",
+  "trainInfoNoGeometry": "Route geometry is unavailable; positions cannot be placed on the map.",
+  "close": "Close",
+  "simLinesTitle": "Trains on the line",
+  "simAtStation": "At {station}",
+  "@simAtStation": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      }
+    }
+  },
+  "simBetween": "Between {from} and {to}",
+  "@simBetween": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "simToYourStation": "{minutes} min to your station",
+  "@simToYourStation": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "simAtYourStation": "At your station now",
+  "simNoTrainsNow": "No train now",
+  "simProgressPercent": "{percent}% of the way",
+  "nextBadge": "Next",
+  "noDirectionService": "No trains depart from this station in this direction.",
+  "tripStartedTitle": "Trip started",
+  "tripStartedBody": "Trip alerts are active. See the train status in the notification bar.",
+  "notifBoardTitle": "Train arrived",
+  "notifBoardBody": "The train is at {station}. Board now.",
+  "@notifBoardBody": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      }
+    }
+  },
+  "notifArriveTitle": "You arrived",
+  "@notifArriveTitle": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      }
+    }
+  },
+  "notifArriveBody": "{station} — {time}",
+  "@notifArriveBody": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTripChannelName": "Active trip",
+  "notifTripChannelDesc": "Live trip status in the notification bar",
+  "notifTripTitle": "Active trip · Tabriz Metro",
+  "notifTripWalk": "Walk to {station} · {minutes} min",
+  "@notifTripWalk": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTripWait": "Waiting for the train · departs {time}",
+  "@notifTripWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTripRide": "Riding to {station} · {minutes} min left",
+  "@notifTripRide": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTripArrived": "You arrived at {station}",
+  "@notifTripArrived": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingTitle": "Enjoying Tabriz Metro?",
+  "ratingBody": "Leave a review in Bazaar and rate the app. It helps us improve.",
+  "ratingStarsHint": "How many stars would you give?",
+  "ratingRateNow": "Rate and review in Bazaar",
+  "ratingLater": "Later",
+  "ratingNever": "Don't ask again",
+  "rateInBazaar": "Rate and review in Bazaar",
+  "writeReview": "Write a review in Bazaar",
+  "bazaarUpdate": "Update from Bazaar",
+  "bazaarUpdateAvailable": "A new version is available in Bazaar",
+  "bazaarUpdateDownloaded": "Bazaar downloaded the update; finish the install",
+  "bazaarUpToDate": "Your version is up to date in Bazaar",
+  "bazaarUpdateUnknown": "Bazaar update status is unknown. Is Bazaar installed?",
+  "bazaarOpenUpdate": "Update in Bazaar",
+  "bazaarInstallUpdate": "Install update",
+  "bazaarAutoUpdate": "Bazaar auto update",
+  "bazaarAutoUpdateOn": "On",
+  "bazaarAutoUpdateOff": "Off; tap to turn on",
+  "bazaarAutoUpdateUnsupported": "This Bazaar version does not support it (version 26.2.0 or newer is needed)",
+  "rateInMyket": "Rate and review in Myket",
+  "ratingBodyMyket": "Leave a review in Myket and rate the app. It helps us improve.",
+  "ratingRateNowMyket": "Rate and review in Myket",
+  "shareTextMyket": "Tabriz Metro — free Line 1 timetable, on Myket: {url}",
+  "@shareTextMyket": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "myketUpdate": "Update from Myket",
+  "myketUpdateBody": "New versions of the app are published on Myket.",
+  "myketOpenPage": "Open the app page in Myket",
+  "onBoardTrain": "On the train"
+}
